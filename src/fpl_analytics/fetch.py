@@ -15,6 +15,8 @@ from typing import Any
 
 import requests
 
+from . import leagues
+
 BASE_URL = "https://fantasy.premierleague.com/api"
 USER_AGENT = "fpl-analytics/0.1 (+https://github.com/)"
 TIMEOUT = 15
@@ -79,6 +81,53 @@ def get_event_live(event: int) -> dict:
     return _get(f"event/{event}/live/")
 
 
+def get_league_standings(league_id: int, page: int = 1) -> dict:
+    """One page (50 managers) of a classic league's standings."""
+    return _get(f"leagues-classic/{league_id}/standings/?page_standings={page}")
+
+
+def fetch_mini_leagues(entry: dict, entry_id: int, max_leagues: int = leagues.MAX_LEAGUES,
+                       max_pages: int = leagues.MAX_STANDINGS_PAGES) -> list[dict]:
+    """Standings for each private classic league, paging until we find you.
+
+    A league that fails to load is skipped (logged) rather than failing the run.
+    """
+    out = []
+    for meta in leagues.private_classic_leagues(entry, max_leagues):
+        rows: list[dict] = []
+        info, has_more = None, False
+        try:
+            for page in range(1, max_pages + 1):
+                data = get_league_standings(meta["id"], page)
+                info = data["league"]
+                rows.extend(data["standings"]["results"])
+                has_more = bool(data["standings"].get("has_next"))
+                if not has_more or any(r["entry"] == entry_id for r in rows):
+                    break
+        except RuntimeError as exc:
+            print(f"warning: skipping league {meta['id']} ({meta.get('name')}): {exc}")
+            continue
+        out.append({"league": info, "standings": rows, "has_more": has_more})
+    return out
+
+
+def fetch_rival_histories(mini_leagues: list[dict], entry_id: int,
+                          max_total: int = leagues.MAX_RIVAL_HISTORIES) -> dict[str, list]:
+    """Gameweek history for the rivals the league view charts, keyed by entry ID (str)."""
+    wanted: list[int] = []
+    for lg in mini_leagues:
+        for rid in leagues.select_rivals(lg["standings"], entry_id):
+            if rid not in wanted:
+                wanted.append(rid)
+    out = {}
+    for rid in wanted[:max_total]:
+        try:
+            out[str(rid)] = get_entry_history(rid)["current"]
+        except RuntimeError as exc:
+            print(f"warning: no history for rival {rid}: {exc}")
+    return out
+
+
 def fetch_history_by_gameweek(entry_id: int, up_to_event: int) -> tuple[dict, dict]:
     """Per-gameweek live stats and squad picks for gameweeks 1..up_to_event.
 
@@ -113,10 +162,14 @@ def fetch_all_for_pipeline(entry_id: int, raw_dir: Path) -> dict[str, Any]:
     entry_picks = get_entry_picks(entry_id, current_event)
     entry_transfers = get_entry_transfers(entry_id)
     event_live, picks_by_gw = fetch_history_by_gameweek(entry_id, current_event)
+    mini_leagues = fetch_mini_leagues(entry, entry_id)
+    rival_histories = fetch_rival_histories(mini_leagues, entry_id)
 
     payload = {
         "event_live": event_live,
         "picks_by_gw": picks_by_gw,
+        "mini_leagues": mini_leagues,
+        "rival_histories": rival_histories,
         "bootstrap": bootstrap,
         "fixtures": fixtures,
         "entry": entry,

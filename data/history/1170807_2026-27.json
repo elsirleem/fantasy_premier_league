@@ -1,0 +1,66 @@
+{
+  "entry_id": 1170807,
+  "season": "2026/27",
+  "gameweeks": [
+    {
+      "gameweek": 1,
+      "points": 53,
+      "total_points": 53,
+      "overall_rank": 3482299
+    },
+    {
+      "gameweek": 2,
+      "points": 108,
+      "total_points": 161,
+      "overall_rank": 1029349
+    },
+    {
+      "gameweek": 3,
+      "points": 46,
+      "total_points": 207,
+      "overall_rank": 1609623
+    },
+    {
+      "gameweek": 4,
+      "points": 81,
+      "total_points": 288,
+      "overall_rank": 1369429
+    },
+    {
+      "gameweek": 5,
+      "points": 46,
+      "total_points": 334,
+      "overall_rank": 1589056
+    },
+    {
+      "gameweek": 6,
+      "points": 61,
+      "total_points": 395,
+      "overall_rank": 1868501
+    },
+    {
+      "gameweek": 7,
+      "points": 88,
+      "total_points": 483,
+      "overall_rank": 892818
+    },
+    {
+      "gameweek": 8,
+      "points": 47,
+      "total_points": 530,
+      "overall_rank": 892762
+    },
+    {
+      "gameweek": 9,
+      "points": 45,
+      "total_points": 575,
+      "overall_rank": 1264032
+    },
+    {
+      "gameweek": 10,
+      "points": 72,
+      "total_points": 647,
+      "overall_rank": 949816
+    }
+  ]
+}

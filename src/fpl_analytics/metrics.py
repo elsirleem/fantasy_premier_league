@@ -36,23 +36,47 @@ def top_value_picks(players: pd.DataFrame, position: str | None = None,
     if max_price:
         df = df[df["price_m"] <= max_price]
 
-    cols = ["web_name", "team_name", "position", "price_m", "total_points",
+    cols = ["id", "web_name", "team_name", "position", "price_m", "total_points",
             "form", "points_per_million", "value_score"]
     return df.sort_values("value_score", ascending=False)[cols].head(top_n).reset_index(drop=True)
+
+
+def value_landscape(players: pd.DataFrame, owned_ids: set[int] | None = None) -> pd.DataFrame:
+    """Every eligible player's price vs. output — the cloud behind the value-picks scatter."""
+    df = add_value_score(players)
+    df = df[(df["minutes"] >= MIN_MINUTES) & (df["status"] == "a")].copy()
+    df["in_squad"] = df["id"].isin(owned_ids or set())
+    cols = ["id", "web_name", "team_name", "position", "price_m", "total_points", "form",
+            "points_per_million", "value_score", "selected_by_percent", "in_squad"]
+    return df[cols].sort_values("value_score", ascending=False).reset_index(drop=True)
 
 
 def differentials(players: pd.DataFrame, max_ownership: float = 10.0, top_n: int = 10) -> pd.DataFrame:
     """Low-ownership players still putting up strong form — climb-the-rank picks."""
     df = players[(players["minutes"] >= MIN_MINUTES) & (players["status"] == "a")]
     df = df[df["selected_by_percent"] <= max_ownership]
-    cols = ["web_name", "team_name", "position", "price_m", "total_points",
+    cols = ["id", "web_name", "team_name", "position", "price_m", "total_points",
             "form", "selected_by_percent"]
     return df.sort_values("form", ascending=False)[cols].head(top_n).reset_index(drop=True)
 
 
-def injury_watch(players: pd.DataFrame) -> pd.DataFrame:
-    """Players with fitness doubts — status != available."""
-    df = players[players["status"] != "a"]
+def injury_watch(players: pd.DataFrame, owned_ids: set[int] | None = None,
+                 min_ownership: float = 0.0) -> pd.DataFrame:
+    """Players with fitness doubts — status != available.
+
+    With `min_ownership`, only players owned by at least that share of managers
+    are listed (plus anyone in `owned_ids`, always) — the full list runs to
+    hundreds of loanees and long-term absentees nobody owns. Your own players
+    sort first, then by ownership.
+    """
+    owned_ids = owned_ids or set()
+    df = players[players["status"] != "a"].copy()
+    df["in_squad"] = df["id"].isin(owned_ids)
+    if min_ownership > 0:
+        df = df[df["in_squad"] | (df["selected_by_percent"].fillna(0) >= min_ownership)]
+    if "news" not in df.columns:
+        df["news"] = ""
+    df = df.sort_values(["in_squad", "selected_by_percent"], ascending=[False, False])
     cols = ["web_name", "team_name", "position", "price_m", "status",
-            "chance_of_playing_next_round"]
+            "chance_of_playing_next_round", "selected_by_percent", "news", "in_squad"]
     return df[cols].reset_index(drop=True)

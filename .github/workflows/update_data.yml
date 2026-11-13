@@ -19,7 +19,7 @@ permissions:
 env:
   # Used when neither a manual input nor the FPL_ENTRY_ID repo variable is set,
   # so the scheduled Tuesday run never starts without an entry ID.
-  DEFAULT_ENTRY_ID: "1702239"
+  DEFAULT_ENTRY_ID: "1170807"
 
 concurrency:
   group: "pages"
@@ -54,7 +54,8 @@ jobs:
       - name: Check for changes
         id: diff
         run: |
-          git add data/processed data/powerbi dashboard/data
+          # data/history = the season archive the Seasons view compares against next year
+          git add data/processed data/powerbi data/history dashboard/data
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

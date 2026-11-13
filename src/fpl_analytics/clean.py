@@ -5,26 +5,44 @@ import pandas as pd
 
 POSITION_MAP = {1: "GKP", 2: "DEF", 3: "MID", 4: "FWD"}
 
+# Fields used by the projection / transfer models. Older API payloads (and the
+# demo dataset) may not carry all of them, so missing ones get a neutral default.
+OPTIONAL_PLAYER_FIELDS = {
+    "starts": None,
+    "ep_next": None,
+    "cost_change_start": 0,
+    "news": "",
+    "expected_goal_involvements_per_90": None,
+}
+
 
 def players_df(bootstrap: dict) -> pd.DataFrame:
     """One row per player (FPL calls them 'elements') with human-readable fields."""
     df = pd.DataFrame(bootstrap["elements"])
     teams = {t["id"]: t["name"] for t in bootstrap["teams"]}
+    short = {t["id"]: t["short_name"] for t in bootstrap["teams"]}
+
+    for col, default in OPTIONAL_PLAYER_FIELDS.items():
+        if col not in df.columns:
+            df[col] = default
 
     df["team_name"] = df["team"].map(teams)
+    df["team_short"] = df["team"].map(short)
     df["position"] = df["element_type"].map(POSITION_MAP)
     df["price_m"] = df["now_cost"] / 10.0
     df["full_name"] = df["first_name"].str.cat(df["second_name"], sep=" ")
-    df["form"] = pd.to_numeric(df["form"], errors="coerce")
-    df["points_per_game"] = pd.to_numeric(df["points_per_game"], errors="coerce")
-    df["selected_by_percent"] = pd.to_numeric(df["selected_by_percent"], errors="coerce")
-    df["ict_index"] = pd.to_numeric(df["ict_index"], errors="coerce")
+    for col in ("form", "points_per_game", "selected_by_percent", "ict_index", "ep_next",
+                "starts", "expected_goal_involvements_per_90"):
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+    df["news"] = df["news"].fillna("")
 
     keep = [
-        "id", "full_name", "web_name", "team_name", "position", "price_m",
-        "total_points", "form", "points_per_game", "minutes", "goals_scored",
+        "id", "full_name", "web_name", "team", "team_name", "team_short", "position",
+        "price_m", "now_cost", "cost_change_start",
+        "total_points", "form", "points_per_game", "minutes", "starts", "goals_scored",
         "assists", "clean_sheets", "bonus", "selected_by_percent", "ict_index",
-        "status", "chance_of_playing_next_round",
+        "expected_goal_involvements_per_90", "ep_next",
+        "status", "chance_of_playing_next_round", "news",
     ]
     return df[keep].copy()
 
@@ -72,14 +90,17 @@ def entry_history_df(entry_history: dict) -> pd.DataFrame:
 def entry_picks_df(entry_picks: dict, players: pd.DataFrame) -> pd.DataFrame:
     """Current gameweek squad: who's playing, captain/vice, bench order."""
     df = pd.DataFrame(entry_picks["picks"]).rename(columns={"position": "squad_slot"})
-    df = df.merge(players[["id", "full_name", "web_name", "position", "team_name", "price_m"]],
-                   left_on="element", right_on="id", how="left")
+    cols = ["id", "full_name", "web_name", "position", "team_name", "price_m"]
+    if "team_short" in players.columns:
+        cols.append("team_short")
+    df = df.merge(players[cols], left_on="element", right_on="id", how="left")
     df["role"] = df.apply(
         lambda r: "Captain" if r["is_captain"] else ("Vice-Captain" if r["is_vice_captain"] else ""),
         axis=1,
     )
     df["starting"] = df["multiplier"] > 0
-    keep = ["squad_slot", "position", "web_name", "team_name", "price_m",
-            "multiplier", "role", "starting"]
+    df = df.rename(columns={"element": "player_id"})
+    keep = ["squad_slot", "player_id", "position", "web_name", "team_name", "team_short",
+            "price_m", "multiplier", "role", "starting"]
     keep = [c for c in keep if c in df.columns]
     return df[keep].sort_values("squad_slot").reset_index(drop=True)
