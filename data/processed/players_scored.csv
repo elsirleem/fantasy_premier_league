@@ -1,5 +1,5 @@
 id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_change_start,total_points,form,points_per_game,minutes,starts,goals_scored,assists,clean_sheets,bonus,selected_by_percent,ict_index,expected_goal_involvements_per_90,ep_next,status,chance_of_playing_next_round,news,points_per_million,form_per_million,value_score
-1,David Raya Martín,Raya,1,Arsenal,ARS,GKP,6.2,62,2,60,6.8,6.0,900,10,0,0,7,6,47.5,19.7,0.0,6.8,a,,,9.68,1.1,0.974
+1,David Raya Martín,Raya,1,Arsenal,ARS,GKP,6.2,62,2,60,6.8,6.0,900,10,0,0,7,6,47.6,19.7,0.0,6.8,a,,,9.68,1.1,0.974
 2,Kepa Arrizabalaga Revuelta,Arrizabalaga,1,Arsenal,ARS,GKP,4.9,49,-1,0,0.0,0.0,0,0,0,0,0,0,0.1,0.0,0.0,0.0,a,,,0.0,0.0,0.186
 3,Illan Meslier,Meslier,1,Arsenal,ARS,GKP,4.9,49,-1,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,a,,,0.0,0.0,0.186
 4,Gabriel dos Santos Magalhães,Gabriel,1,Arsenal,ARS,DEF,8.1,81,1,66,9.8,6.6,900,10,1,0,7,5,26.2,47.8,0.17,9.8,a,,,8.15,1.21,0.962
@@ -53,7 +53,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 55,Ollie Watkins,Watkins,2,Aston Villa,AVL,FWD,7.8,78,-2,0,0.0,0.0,0,0,0,0,0,0,2.2,0.0,0.0,0.0,u,0.0,Has joined Al Hilal permanently,0.0,0.0,0.186
 56,Tammy Abraham,Abraham,2,Aston Villa,AVL,FWD,5.5,55,0,4,0.0,1.0,71,0,0,0,0,0,0.2,1.1,0.0,0.0,a,100.0,,0.73,0.0,0.348
 160,Alejandro Garnacho Ferreyra,Garnacho,2,Aston Villa,AVL,MID,5.7,57,-3,4,0.2,1.0,34,0,0,0,0,0,0.3,2.9,0.37,0.2,a,,,0.7,0.04,0.439
-166,Nicolas Jackson,N.Jackson,2,Aston Villa,AVL,FWD,7.1,71,6,54,8.8,6.0,722,9,6,1,2,12,31.2,66.5,0.54,8.8,a,,,7.61,1.24,0.951
+166,Nicolas Jackson,N.Jackson,2,Aston Villa,AVL,FWD,7.1,71,6,54,8.8,6.0,722,9,6,1,2,12,31.3,66.5,0.54,8.8,a,,,7.61,1.24,0.951
 582,Brian Madjo,Madjo,2,Aston Villa,AVL,FWD,5.3,53,-2,1,0.2,0.5,12,0,0,0,0,0,0.2,1.2,0.0,0.2,a,100.0,,0.19,0.04,0.381
 596,Matteo Ruggeri,Ruggeri,2,Aston Villa,AVL,DEF,4.4,44,-1,6,0.0,1.5,158,2,0,0,0,0,0.1,6.3,0.03,0.0,i,0.0,Hamstring injury - Expected back 2 Jan,1.36,0.0,0.391
 597,Zion Suzuki,Suzuki,2,Aston Villa,AVL,GKP,5.0,50,0,31,3.2,3.4,810,9,0,0,2,5,3.1,27.8,0.0,3.2,a,,,6.2,0.64,0.857
