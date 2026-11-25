@@ -2,9 +2,13 @@ name: Update FPL data & deploy dashboard
 
 on:
   schedule:
-    # Every Tuesday at 06:00 UTC — a day or two after most gameweeks finish,
-    # so bonus points and defensive-contribution points have settled.
-    - cron: "0 6 * * 2"
+    # Twice a day. Deadlines move around (Tue / Fri / Sat, and back-to-back
+    # midweek rounds in Dec–Jan), so a weekly run can miss a deadline entirely.
+    # 05:17 UTC picks up overnight price changes; 16:17 UTC picks up press-
+    # conference team news before evening deadlines. Odd minutes on purpose:
+    # GitHub delays scheduled runs most at the top of the hour.
+    - cron: "17 5 * * *"
+    - cron: "17 16 * * *"
   workflow_dispatch:
     inputs:
       entry_id:
@@ -18,7 +22,7 @@ permissions:
 
 env:
   # Used when neither a manual input nor the FPL_ENTRY_ID repo variable is set,
-  # so the scheduled Tuesday run never starts without an entry ID.
+  # so scheduled runs never start without an entry ID.
   DEFAULT_ENTRY_ID: "1170807"
 
 concurrency:

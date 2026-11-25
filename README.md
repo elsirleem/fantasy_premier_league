@@ -69,7 +69,7 @@ weights live at the top of [`projections.py`](src/fpl_analytics/projections.py).
 Datenabruf          Bereinigung         Analyse              Visualisierung       Publikation
 (fetch.py)    ->    (clean.py)    ->    (metrics.py,   ->    (dashboard/     ->   (GitHub Pages,
 official FPL         raw JSON ->         squad.py)            index.html,          GitHub Actions,
-API, no auth          tidy pandas        value scores,         inline SVG           weekly cron)
+API, no auth          tidy pandas        value scores,         inline SVG           daily cron)
 needed                 DataFrames         rank trend,           charts, no
                                            bench waste           chart library)
 ```
@@ -142,9 +142,10 @@ pytest tests/ -v
 3. **Settings → Pages** — set Source to "GitHub Actions".
 4. Run the **"Update FPL data & deploy dashboard"** workflow once manually
    (Actions tab → select it → "Run workflow") to generate the first live
-   deploy. After that it runs weekly on its own (Tuesdays, 06:00 UTC —
-   adjust the cron in `.github/workflows/update_data.yml` if you'd rather
-   it ran right after your gameweek deadline).
+   deploy. After that it runs twice a day on its own (05:17 and 16:17 UTC),
+   so the next gameweek's plan is up within hours of the last one finishing,
+   even in midweek rounds. GitHub can start scheduled runs hours late, so
+   for last-minute injury news before a deadline, use "Run workflow" by hand.
 
 ### Demo data
 
