@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T23:51:25.877056+00:00",
+  "generated_at": "2026-12-02T13:53:46.181052+00:00",
   "is_demo": false,
   "entry_id": 1170807,
   "season": "2026/27",
   "current_gameweek": 13,
-  "total_players": 11360751,
+  "total_players": 11362418,
   "summary": {
     "manager_name": "S Lawal",
     "team_name": "ghost_fc",
     "current_gameweek": 13,
     "total_points": 740,
-    "overall_rank": 828954,
-    "rank_climbed": 2653345,
-    "rank_change_last_gw": 0,
+    "overall_rank": 849782,
+    "rank_climbed": 2632517,
+    "rank_change_last_gw": -20828,
     "gameweek_points": 0,
     "team_value": 103.5,
     "bank": 1.5,
@@ -164,7 +164,7 @@
       "gameweek": 13,
       "points": 0,
       "total_points": 740,
-      "overall_rank": 828954,
+      "overall_rank": 849782,
       "bench_points": 0,
       "transfer_cost": 0,
       "average_points": 0,
@@ -1750,7 +1750,7 @@
               5.74
             ],
             "status": "a",
-            "selected_by_percent": 6.1,
+            "selected_by_percent": 6.2,
             "gain": 11.49
           },
           {
@@ -1830,7 +1830,7 @@
             5.46
           ],
           "status": "a",
-          "selected_by_percent": 9.5
+          "selected_by_percent": 9.6
         },
         "gain": 7.47,
         "bank_after_m": 3.6,
@@ -1971,7 +1971,7 @@
               4.75
             ],
             "status": "a",
-            "selected_by_percent": 19.7,
+            "selected_by_percent": 19.8,
             "gain": 2.41
           },
           {
@@ -2032,7 +2032,7 @@
             5.74
           ],
           "status": "a",
-          "selected_by_percent": 6.1
+          "selected_by_percent": 6.2
         },
         "gain": 6.2,
         "bank_after_m": 4.4,
@@ -2154,7 +2154,7 @@
               4.75
             ],
             "status": "a",
-            "selected_by_percent": 19.7,
+            "selected_by_percent": 19.8,
             "gain": -0.81
           },
           {
@@ -3622,9 +3622,9 @@
           "entry": 881348,
           "entry_name": "Red Djed Redemption",
           "player_name": "Leo Gould",
-          "event_total": 9,
-          "total": 777,
-          "gap": 37,
+          "event_total": 10,
+          "total": 778,
+          "gap": 38,
           "is_you": false
         },
         {
@@ -3952,7 +3952,7 @@
               657,
               687,
               768,
-              768
+              777
             ]
           },
           {
@@ -4058,9 +4058,9 @@
           "entry": 7311163,
           "entry_name": "CHEIF PRIST FC",
           "player_name": "Dave okorie",
-          "event_total": 9,
-          "total": 722,
-          "gap": -18,
+          "event_total": 10,
+          "total": 723,
+          "gap": -17,
           "is_you": false
         },
         {
@@ -4382,10 +4382,10 @@
       "season": "2026/27",
       "gameweeks_played": 13,
       "total_points": 740,
-      "overall_rank": 828954,
+      "overall_rank": 849782,
       "avg_per_gw": 56.9,
       "projected_total": 2163,
-      "top_percent": 7.3
+      "top_percent": 7.5
     },
     "past": [
       {
@@ -4599,7 +4599,7 @@
       "total_points": 61,
       "form": 4.8,
       "points_per_million": 13.26,
-      "value_score": 0.991,
+      "value_score": 0.992,
       "xp_next": 5.98,
       "xp_horizon": 26.07
     },
@@ -4609,12 +4609,12 @@
       "team_name": "Coventry City",
       "position": "MID",
       "price_m": 5.0,
-      "total_points": 60,
-      "form": 5.8,
-      "points_per_million": 12.0,
-      "value_score": 0.988,
-      "xp_next": 4.56,
-      "xp_horizon": 23.28
+      "total_points": 61,
+      "form": 6.0,
+      "points_per_million": 12.2,
+      "value_score": 0.989,
+      "xp_next": 4.69,
+      "xp_horizon": 23.94
     },
     {
       "id": 295,
@@ -4677,7 +4677,7 @@
       "total_points": 51,
       "form": 3.8,
       "points_per_million": 12.14,
-      "value_score": 0.978,
+      "value_score": 0.977,
       "xp_next": 3.23,
       "xp_horizon": 17.86
     },
@@ -4903,7 +4903,7 @@
         "total_points": 61,
         "form": 4.8,
         "points_per_million": 13.26,
-        "value_score": 0.991,
+        "value_score": 0.992,
         "xp_next": 5.98,
         "xp_horizon": 26.07
       },
@@ -4929,7 +4929,7 @@
         "total_points": 51,
         "form": 3.8,
         "points_per_million": 12.14,
-        "value_score": 0.978,
+        "value_score": 0.977,
         "xp_next": 3.23,
         "xp_horizon": 17.86
       },
@@ -4993,12 +4993,12 @@
         "team_name": "Coventry City",
         "position": "MID",
         "price_m": 5.0,
-        "total_points": 60,
-        "form": 5.8,
-        "points_per_million": 12.0,
-        "value_score": 0.988,
-        "xp_next": 4.56,
-        "xp_horizon": 23.28
+        "total_points": 61,
+        "form": 6.0,
+        "points_per_million": 12.2,
+        "value_score": 0.989,
+        "xp_next": 4.69,
+        "xp_horizon": 23.94
       },
       {
         "id": 86,
@@ -5048,7 +5048,7 @@
         "total_points": 40,
         "form": 4.5,
         "points_per_million": 8.89,
-        "value_score": 0.947,
+        "value_score": 0.948,
         "xp_next": 3.33,
         "xp_horizon": 18.16
       },
@@ -5074,7 +5074,7 @@
         "total_points": 67,
         "form": 8.5,
         "points_per_million": 8.7,
-        "value_score": 0.945,
+        "value_score": 0.946,
         "xp_next": 6.03,
         "xp_horizon": 34.9
       },
@@ -5193,7 +5193,7 @@
         "total_points": 58,
         "form": 3.8,
         "points_per_million": 7.95,
-        "value_score": 0.866,
+        "value_score": 0.865,
         "xp_next": 4.82,
         "xp_horizon": 21.07
       }
@@ -5224,7 +5224,7 @@
       "total_points": 61,
       "form": 4.8,
       "points_per_million": 13.26,
-      "value_score": 0.991,
+      "value_score": 0.992,
       "selected_by_percent": 3.1,
       "in_squad": false,
       "xp_next": 5.98,
@@ -5236,14 +5236,14 @@
       "team_name": "Coventry City",
       "position": "MID",
       "price_m": 5.0,
-      "total_points": 60,
-      "form": 5.8,
-      "points_per_million": 12.0,
-      "value_score": 0.988,
-      "selected_by_percent": 2.5,
+      "total_points": 61,
+      "form": 6.0,
+      "points_per_million": 12.2,
+      "value_score": 0.989,
+      "selected_by_percent": 2.6,
       "in_squad": false,
-      "xp_next": 4.56,
-      "xp_horizon": 23.28
+      "xp_next": 4.69,
+      "xp_horizon": 23.94
     },
     {
       "id": 295,
@@ -5270,7 +5270,7 @@
       "form": 5.0,
       "points_per_million": 12.69,
       "value_score": 0.983,
-      "selected_by_percent": 9.7,
+      "selected_by_percent": 9.8,
       "in_squad": true,
       "xp_next": 6.34,
       "xp_horizon": 27.65
@@ -5285,7 +5285,7 @@
       "form": 4.8,
       "points_per_million": 12.35,
       "value_score": 0.981,
-      "selected_by_percent": 9.5,
+      "selected_by_percent": 9.6,
       "in_squad": false,
       "xp_next": 6.04,
       "xp_horizon": 26.33
@@ -5314,7 +5314,7 @@
       "total_points": 51,
       "form": 3.8,
       "points_per_million": 12.14,
-      "value_score": 0.978,
+      "value_score": 0.977,
       "selected_by_percent": 11.8,
       "in_squad": false,
       "xp_next": 3.23,
@@ -5390,7 +5390,7 @@
       "form": 5.5,
       "points_per_million": 10.53,
       "value_score": 0.967,
-      "selected_by_percent": 6.1,
+      "selected_by_percent": 6.2,
       "in_squad": false,
       "xp_next": 6.34,
       "xp_horizon": 26.9
@@ -5420,7 +5420,7 @@
       "form": 5.5,
       "points_per_million": 11.04,
       "value_score": 0.965,
-      "selected_by_percent": 30.4,
+      "selected_by_percent": 30.5,
       "in_squad": true,
       "xp_next": 6.76,
       "xp_horizon": 29.64
@@ -5465,7 +5465,7 @@
       "form": 5.2,
       "points_per_million": 11.01,
       "value_score": 0.958,
-      "selected_by_percent": 36.5,
+      "selected_by_percent": 36.6,
       "in_squad": true,
       "xp_next": 6.64,
       "xp_horizon": 29.12
@@ -5531,6 +5531,21 @@
       "xp_horizon": 19.18
     },
     {
+      "id": 290,
+      "web_name": "Slater",
+      "team_name": "Hull City",
+      "position": "MID",
+      "price_m": 4.5,
+      "total_points": 40,
+      "form": 4.5,
+      "points_per_million": 8.89,
+      "value_score": 0.948,
+      "selected_by_percent": 4.0,
+      "in_squad": false,
+      "xp_next": 3.33,
+      "xp_horizon": 18.16
+    },
+    {
       "id": 449,
       "web_name": "Hall",
       "team_name": "Newcastle",
@@ -5546,34 +5561,19 @@
       "xp_horizon": 20.7
     },
     {
-      "id": 290,
-      "web_name": "Slater",
-      "team_name": "Hull City",
+      "id": 366,
+      "web_name": "Wirtz",
+      "team_name": "Liverpool",
       "position": "MID",
-      "price_m": 4.5,
-      "total_points": 40,
-      "form": 4.5,
-      "points_per_million": 8.89,
-      "value_score": 0.947,
-      "selected_by_percent": 4.0,
-      "in_squad": false,
-      "xp_next": 3.33,
-      "xp_horizon": 18.16
-    },
-    {
-      "id": 82,
-      "web_name": "Kelleher",
-      "team_name": "Brentford",
-      "position": "GKP",
-      "price_m": 5.0,
-      "total_points": 48,
-      "form": 3.8,
-      "points_per_million": 9.6,
+      "price_m": 7.7,
+      "total_points": 67,
+      "form": 8.5,
+      "points_per_million": 8.7,
       "value_score": 0.946,
-      "selected_by_percent": 5.9,
-      "in_squad": false,
-      "xp_next": 3.48,
-      "xp_horizon": 19.79
+      "selected_by_percent": 25.6,
+      "in_squad": true,
+      "xp_next": 6.03,
+      "xp_horizon": 34.9
     },
     {
       "id": 127,
@@ -5591,49 +5591,19 @@
       "xp_horizon": 21.1
     },
     {
-      "id": 366,
-      "web_name": "Wirtz",
-      "team_name": "Liverpool",
-      "position": "MID",
-      "price_m": 7.7,
-      "total_points": 67,
-      "form": 8.5,
-      "points_per_million": 8.7,
-      "value_score": 0.945,
-      "selected_by_percent": 25.4,
-      "in_squad": true,
-      "xp_next": 6.03,
-      "xp_horizon": 34.9
-    },
-    {
-      "id": 656,
-      "web_name": "Mfuni",
-      "team_name": "Coventry City",
-      "position": "DEF",
-      "price_m": 4.0,
-      "total_points": 35,
-      "form": 4.2,
-      "points_per_million": 8.75,
-      "value_score": 0.945,
-      "selected_by_percent": 0.2,
+      "id": 82,
+      "web_name": "Kelleher",
+      "team_name": "Brentford",
+      "position": "GKP",
+      "price_m": 5.0,
+      "total_points": 48,
+      "form": 3.8,
+      "points_per_million": 9.6,
+      "value_score": 0.946,
+      "selected_by_percent": 5.9,
       "in_squad": false,
-      "xp_next": 1.89,
-      "xp_horizon": 9.44
-    },
-    {
-      "id": 124,
-      "web_name": "Gro\u00df",
-      "team_name": "Brighton",
-      "position": "MID",
-      "price_m": 6.4,
-      "total_points": 76,
-      "form": 4.0,
-      "points_per_million": 11.88,
-      "value_score": 0.94,
-      "selected_by_percent": 49.0,
-      "in_squad": true,
-      "xp_next": 5.38,
-      "xp_horizon": 26.52
+      "xp_next": 3.48,
+      "xp_horizon": 19.79
     },
     {
       "id": 598,
@@ -5651,6 +5621,21 @@
       "xp_horizon": 17.37
     },
     {
+      "id": 124,
+      "web_name": "Gro\u00df",
+      "team_name": "Brighton",
+      "position": "MID",
+      "price_m": 6.4,
+      "total_points": 76,
+      "form": 4.0,
+      "points_per_million": 11.88,
+      "value_score": 0.94,
+      "selected_by_percent": 49.0,
+      "in_squad": true,
+      "xp_next": 5.38,
+      "xp_horizon": 26.52
+    },
+    {
       "id": 362,
       "web_name": "Jacquet",
       "team_name": "Liverpool",
@@ -5666,6 +5651,21 @@
       "xp_horizon": 19.8
     },
     {
+      "id": 656,
+      "web_name": "Mfuni",
+      "team_name": "Coventry City",
+      "position": "DEF",
+      "price_m": 4.0,
+      "total_points": 34,
+      "form": 4.0,
+      "points_per_million": 8.5,
+      "value_score": 0.938,
+      "selected_by_percent": 0.2,
+      "in_squad": false,
+      "xp_next": 1.8,
+      "xp_horizon": 9.0
+    },
+    {
       "id": 346,
       "web_name": "Calvert-Lewin",
       "team_name": "Leeds",
@@ -5675,7 +5675,7 @@
       "form": 4.5,
       "points_per_million": 9.02,
       "value_score": 0.933,
-      "selected_by_percent": 19.7,
+      "selected_by_percent": 19.8,
       "in_squad": false,
       "xp_next": 5.26,
       "xp_horizon": 23.48
@@ -5705,25 +5705,10 @@
       "form": 4.0,
       "points_per_million": 9.84,
       "value_score": 0.93,
-      "selected_by_percent": 8.9,
+      "selected_by_percent": 9.0,
       "in_squad": false,
       "xp_next": 5.2,
       "xp_horizon": 22.73
-    },
-    {
-      "id": 31,
-      "web_name": "Konsa",
-      "team_name": "Arsenal",
-      "position": "DEF",
-      "price_m": 4.9,
-      "total_points": 59,
-      "form": 2.5,
-      "points_per_million": 12.04,
-      "value_score": 0.926,
-      "selected_by_percent": 24.9,
-      "in_squad": false,
-      "xp_next": 3.13,
-      "xp_horizon": 16.75
     },
     {
       "id": 194,
@@ -5739,6 +5724,21 @@
       "in_squad": false,
       "xp_next": 1.76,
       "xp_horizon": 8.97
+    },
+    {
+      "id": 31,
+      "web_name": "Konsa",
+      "team_name": "Arsenal",
+      "position": "DEF",
+      "price_m": 4.9,
+      "total_points": 59,
+      "form": 2.5,
+      "points_per_million": 12.04,
+      "value_score": 0.925,
+      "selected_by_percent": 24.9,
+      "in_squad": false,
+      "xp_next": 3.13,
+      "xp_horizon": 16.75
     },
     {
       "id": 52,
@@ -5944,8 +5944,8 @@
       "total_points": 58,
       "form": 4.2,
       "points_per_million": 8.66,
-      "value_score": 0.901,
-      "selected_by_percent": 6.7,
+      "value_score": 0.902,
+      "selected_by_percent": 6.8,
       "in_squad": true,
       "xp_next": 5.2,
       "xp_horizon": 23.2
@@ -5996,21 +5996,6 @@
       "xp_horizon": 11.56
     },
     {
-      "id": 110,
-      "web_name": "Rushworth",
-      "team_name": "Coventry City",
-      "position": "GKP",
-      "price_m": 4.5,
-      "total_points": 36,
-      "form": 3.0,
-      "points_per_million": 8.0,
-      "value_score": 0.894,
-      "selected_by_percent": 0.8,
-      "in_squad": false,
-      "xp_next": 2.75,
-      "xp_horizon": 13.76
-    },
-    {
       "id": 15,
       "web_name": "\u00d8degaard",
       "team_name": "Arsenal",
@@ -6020,10 +6005,25 @@
       "form": 4.2,
       "points_per_million": 8.36,
       "value_score": 0.893,
-      "selected_by_percent": 16.0,
+      "selected_by_percent": 15.9,
       "in_squad": true,
       "xp_next": 4.23,
       "xp_horizon": 22.45
+    },
+    {
+      "id": 110,
+      "web_name": "Rushworth",
+      "team_name": "Coventry City",
+      "position": "GKP",
+      "price_m": 4.5,
+      "total_points": 36,
+      "form": 3.0,
+      "points_per_million": 8.0,
+      "value_score": 0.893,
+      "selected_by_percent": 0.8,
+      "in_squad": false,
+      "xp_next": 2.75,
+      "xp_horizon": 13.76
     },
     {
       "id": 368,
@@ -6154,7 +6154,7 @@
       "total_points": 48,
       "form": 2.8,
       "points_per_million": 8.73,
-      "value_score": 0.885,
+      "value_score": 0.886,
       "selected_by_percent": 1.3,
       "in_squad": false,
       "xp_next": 3.09,
@@ -6251,21 +6251,6 @@
       "xp_horizon": 12.71
     },
     {
-      "id": 95,
-      "web_name": "O.Dango",
-      "team_name": "Brentford",
-      "position": "MID",
-      "price_m": 6.2,
-      "total_points": 43,
-      "form": 4.5,
-      "points_per_million": 6.94,
-      "value_score": 0.872,
-      "selected_by_percent": 0.5,
-      "in_squad": false,
-      "xp_next": 2.55,
-      "xp_horizon": 13.6
-    },
-    {
       "id": 167,
       "web_name": "Delap",
       "team_name": "Nott'm Forest",
@@ -6279,6 +6264,21 @@
       "in_squad": false,
       "xp_next": 3.03,
       "xp_horizon": 15.55
+    },
+    {
+      "id": 95,
+      "web_name": "O.Dango",
+      "team_name": "Brentford",
+      "position": "MID",
+      "price_m": 6.2,
+      "total_points": 43,
+      "form": 4.5,
+      "points_per_million": 6.94,
+      "value_score": 0.871,
+      "selected_by_percent": 0.5,
+      "in_squad": false,
+      "xp_next": 2.55,
+      "xp_horizon": 13.6
     },
     {
       "id": 129,
@@ -6311,21 +6311,6 @@
       "xp_horizon": 13.85
     },
     {
-      "id": 166,
-      "web_name": "N.Jackson",
-      "team_name": "Aston Villa",
-      "position": "FWD",
-      "price_m": 7.3,
-      "total_points": 58,
-      "form": 3.8,
-      "points_per_million": 7.95,
-      "value_score": 0.866,
-      "selected_by_percent": 36.0,
-      "in_squad": true,
-      "xp_next": 4.82,
-      "xp_horizon": 21.07
-    },
-    {
       "id": 210,
       "web_name": "Wharton",
       "team_name": "Crystal Palace",
@@ -6341,34 +6326,19 @@
       "xp_horizon": 16.07
     },
     {
-      "id": 47,
-      "web_name": "Kamara",
+      "id": 166,
+      "web_name": "N.Jackson",
       "team_name": "Aston Villa",
-      "position": "MID",
-      "price_m": 5.0,
-      "total_points": 40,
-      "form": 2.5,
-      "points_per_million": 8.0,
+      "position": "FWD",
+      "price_m": 7.3,
+      "total_points": 58,
+      "form": 3.8,
+      "points_per_million": 7.95,
       "value_score": 0.865,
-      "selected_by_percent": 0.4,
-      "in_squad": false,
-      "xp_next": 3.35,
-      "xp_horizon": 14.64
-    },
-    {
-      "id": 53,
-      "web_name": "Manzambi",
-      "team_name": "Aston Villa",
-      "position": "MID",
-      "price_m": 6.2,
-      "total_points": 50,
-      "form": 3.0,
-      "points_per_million": 8.06,
-      "value_score": 0.865,
-      "selected_by_percent": 9.1,
-      "in_squad": false,
-      "xp_next": 3.31,
-      "xp_horizon": 14.48
+      "selected_by_percent": 36.0,
+      "in_squad": true,
+      "xp_next": 4.82,
+      "xp_horizon": 21.07
     },
     {
       "id": 8,
@@ -6384,6 +6354,36 @@
       "in_squad": true,
       "xp_next": 2.87,
       "xp_horizon": 15.41
+    },
+    {
+      "id": 53,
+      "web_name": "Manzambi",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 6.2,
+      "total_points": 50,
+      "form": 3.0,
+      "points_per_million": 8.06,
+      "value_score": 0.864,
+      "selected_by_percent": 9.1,
+      "in_squad": false,
+      "xp_next": 3.31,
+      "xp_horizon": 14.48
+    },
+    {
+      "id": 47,
+      "web_name": "Kamara",
+      "team_name": "Aston Villa",
+      "position": "MID",
+      "price_m": 5.0,
+      "total_points": 40,
+      "form": 2.5,
+      "points_per_million": 8.0,
+      "value_score": 0.864,
+      "selected_by_percent": 0.4,
+      "in_squad": false,
+      "xp_next": 3.35,
+      "xp_horizon": 14.64
     },
     {
       "id": 445,
@@ -6461,21 +6461,6 @@
       "xp_horizon": 5.73
     },
     {
-      "id": 480,
-      "web_name": "Gibbs-White",
-      "team_name": "Nott'm Forest",
-      "position": "MID",
-      "price_m": 7.8,
-      "total_points": 54,
-      "form": 5.0,
-      "points_per_million": 6.92,
-      "value_score": 0.854,
-      "selected_by_percent": 11.5,
-      "in_squad": false,
-      "xp_next": 4.29,
-      "xp_horizon": 21.99
-    },
-    {
       "id": 650,
       "web_name": "Affengruber",
       "team_name": "Fulham",
@@ -6504,6 +6489,21 @@
       "in_squad": false,
       "xp_next": 2.27,
       "xp_horizon": 12.09
+    },
+    {
+      "id": 480,
+      "web_name": "Gibbs-White",
+      "team_name": "Nott'm Forest",
+      "position": "MID",
+      "price_m": 7.9,
+      "total_points": 54,
+      "form": 5.0,
+      "points_per_million": 6.84,
+      "value_score": 0.849,
+      "selected_by_percent": 11.6,
+      "in_squad": false,
+      "xp_next": 4.29,
+      "xp_horizon": 21.99
     },
     {
       "id": 226,
@@ -6656,6 +6656,21 @@
       "xp_horizon": 14.08
     },
     {
+      "id": 474,
+      "web_name": "Jair Cunha",
+      "team_name": "Nott'm Forest",
+      "position": "DEF",
+      "price_m": 4.4,
+      "total_points": 27,
+      "form": 2.8,
+      "points_per_million": 6.14,
+      "value_score": 0.83,
+      "selected_by_percent": 0.2,
+      "in_squad": false,
+      "xp_next": 2.04,
+      "xp_horizon": 10.99
+    },
+    {
       "id": 271,
       "web_name": "Muniz",
       "team_name": "Fulham",
@@ -6684,21 +6699,6 @@
       "in_squad": false,
       "xp_next": 2.9,
       "xp_horizon": 12.3
-    },
-    {
-      "id": 474,
-      "web_name": "Jair Cunha",
-      "team_name": "Nott'm Forest",
-      "position": "DEF",
-      "price_m": 4.4,
-      "total_points": 27,
-      "form": 2.8,
-      "points_per_million": 6.14,
-      "value_score": 0.829,
-      "selected_by_percent": 0.2,
-      "in_squad": false,
-      "xp_next": 2.04,
-      "xp_horizon": 10.99
     },
     {
       "id": 372,
@@ -6761,21 +6761,6 @@
       "xp_horizon": 12.72
     },
     {
-      "id": 214,
-      "web_name": "Kamada",
-      "team_name": "Crystal Palace",
-      "position": "MID",
-      "price_m": 5.0,
-      "total_points": 40,
-      "form": 1.5,
-      "points_per_million": 8.0,
-      "value_score": 0.823,
-      "selected_by_percent": 0.5,
-      "in_squad": false,
-      "xp_next": 2.28,
-      "xp_horizon": 11.87
-    },
-    {
       "id": 85,
       "web_name": "Van den Berg",
       "team_name": "Brentford",
@@ -6789,6 +6774,21 @@
       "in_squad": false,
       "xp_next": 1.78,
       "xp_horizon": 10.14
+    },
+    {
+      "id": 214,
+      "web_name": "Kamada",
+      "team_name": "Crystal Palace",
+      "position": "MID",
+      "price_m": 5.0,
+      "total_points": 40,
+      "form": 1.5,
+      "points_per_million": 8.0,
+      "value_score": 0.822,
+      "selected_by_percent": 0.5,
+      "in_squad": false,
+      "xp_next": 2.28,
+      "xp_horizon": 11.87
     },
     {
       "id": 379,
@@ -6980,25 +6980,10 @@
       "form": 2.5,
       "points_per_million": 7.14,
       "value_score": 0.801,
-      "selected_by_percent": 25.9,
+      "selected_by_percent": 25.8,
       "in_squad": false,
       "xp_next": 1.99,
       "xp_horizon": 11.32
-    },
-    {
-      "id": 261,
-      "web_name": "Iwobi",
-      "team_name": "Fulham",
-      "position": "MID",
-      "price_m": 5.4,
-      "total_points": 43,
-      "form": 1.2,
-      "points_per_million": 7.96,
-      "value_score": 0.8,
-      "selected_by_percent": 1.2,
-      "in_squad": false,
-      "xp_next": 2.28,
-      "xp_horizon": 11.62
     },
     {
       "id": 503,
@@ -7014,6 +6999,21 @@
       "in_squad": false,
       "xp_next": 1.71,
       "xp_horizon": 9.06
+    },
+    {
+      "id": 261,
+      "web_name": "Iwobi",
+      "team_name": "Fulham",
+      "position": "MID",
+      "price_m": 5.4,
+      "total_points": 43,
+      "form": 1.2,
+      "points_per_million": 7.96,
+      "value_score": 0.799,
+      "selected_by_percent": 1.2,
+      "in_squad": false,
+      "xp_next": 2.28,
+      "xp_horizon": 11.62
     },
     {
       "id": 472,
@@ -7091,6 +7091,21 @@
       "xp_horizon": 12.35
     },
     {
+      "id": 204,
+      "web_name": "Mitchell",
+      "team_name": "Crystal Palace",
+      "position": "DEF",
+      "price_m": 4.3,
+      "total_points": 35,
+      "form": 0.8,
+      "points_per_million": 8.14,
+      "value_score": 0.794,
+      "selected_by_percent": 4.0,
+      "in_squad": false,
+      "xp_next": 1.76,
+      "xp_horizon": 9.05
+    },
+    {
       "id": 75,
       "web_name": "Christie",
       "team_name": "Bournemouth",
@@ -7115,7 +7130,7 @@
       "form": 2.2,
       "points_per_million": 7.2,
       "value_score": 0.792,
-      "selected_by_percent": 52.7,
+      "selected_by_percent": 52.6,
       "in_squad": false,
       "xp_next": 3.35,
       "xp_horizon": 17.2
@@ -7136,6 +7151,21 @@
       "xp_horizon": 8.54
     },
     {
+      "id": 593,
+      "web_name": "Dedi\u0107",
+      "team_name": "Newcastle",
+      "position": "DEF",
+      "price_m": 4.3,
+      "total_points": 30,
+      "form": 1.2,
+      "points_per_million": 6.98,
+      "value_score": 0.787,
+      "selected_by_percent": 0.9,
+      "in_squad": false,
+      "xp_next": 1.69,
+      "xp_horizon": 7.07
+    },
+    {
       "id": 73,
       "web_name": "Adams",
       "team_name": "Bournemouth",
@@ -7151,21 +7181,6 @@
       "xp_horizon": 9.48
     },
     {
-      "id": 204,
-      "web_name": "Mitchell",
-      "team_name": "Crystal Palace",
-      "position": "DEF",
-      "price_m": 4.4,
-      "total_points": 35,
-      "form": 0.8,
-      "points_per_million": 7.95,
-      "value_score": 0.785,
-      "selected_by_percent": 4.0,
-      "in_squad": false,
-      "xp_next": 1.76,
-      "xp_horizon": 9.05
-    },
-    {
       "id": 138,
       "web_name": "Kostoulas",
       "team_name": "Brighton",
@@ -7174,8 +7189,8 @@
       "total_points": 48,
       "form": 0.8,
       "points_per_million": 8.57,
-      "value_score": 0.785,
-      "selected_by_percent": 6.7,
+      "value_score": 0.786,
+      "selected_by_percent": 6.6,
       "in_squad": false,
       "xp_next": 1.88,
       "xp_horizon": 9.27
@@ -7189,7 +7204,7 @@
       "total_points": 21,
       "form": 2.8,
       "points_per_million": 4.77,
-      "value_score": 0.784,
+      "value_score": 0.785,
       "selected_by_percent": 0.5,
       "in_squad": false,
       "xp_next": 1.68,
@@ -7211,21 +7226,6 @@
       "xp_horizon": 9.58
     },
     {
-      "id": 415,
-      "web_name": "Dorgu",
-      "team_name": "Man Utd",
-      "position": "MID",
-      "price_m": 5.7,
-      "total_points": 25,
-      "form": 3.8,
-      "points_per_million": 4.39,
-      "value_score": 0.781,
-      "selected_by_percent": 0.3,
-      "in_squad": false,
-      "xp_next": 1.33,
-      "xp_horizon": 5.94
-    },
-    {
       "id": 259,
       "web_name": "Diop",
       "team_name": "Ipswich Town",
@@ -7241,19 +7241,19 @@
       "xp_horizon": 7.36
     },
     {
-      "id": 593,
-      "web_name": "Dedi\u0107",
-      "team_name": "Newcastle",
-      "position": "DEF",
-      "price_m": 4.4,
-      "total_points": 30,
-      "form": 1.2,
-      "points_per_million": 6.82,
-      "value_score": 0.78,
-      "selected_by_percent": 0.9,
+      "id": 415,
+      "web_name": "Dorgu",
+      "team_name": "Man Utd",
+      "position": "MID",
+      "price_m": 5.7,
+      "total_points": 25,
+      "form": 3.8,
+      "points_per_million": 4.39,
+      "value_score": 0.781,
+      "selected_by_percent": 0.3,
       "in_squad": false,
-      "xp_next": 1.69,
-      "xp_horizon": 7.07
+      "xp_next": 1.33,
+      "xp_horizon": 5.94
     },
     {
       "id": 526,
@@ -7361,21 +7361,6 @@
       "xp_horizon": 8.8
     },
     {
-      "id": 282,
-      "web_name": "Giles",
-      "team_name": "Hull City",
-      "position": "DEF",
-      "price_m": 4.0,
-      "total_points": 32,
-      "form": 0.5,
-      "points_per_million": 8.0,
-      "value_score": 0.764,
-      "selected_by_percent": 2.2,
-      "in_squad": false,
-      "xp_next": 0.86,
-      "xp_horizon": 4.76
-    },
-    {
       "id": 161,
       "web_name": "Lavia",
       "team_name": "Chelsea",
@@ -7404,6 +7389,21 @@
       "in_squad": false,
       "xp_next": 1.61,
       "xp_horizon": 8.22
+    },
+    {
+      "id": 282,
+      "web_name": "Giles",
+      "team_name": "Hull City",
+      "position": "DEF",
+      "price_m": 4.0,
+      "total_points": 32,
+      "form": 0.5,
+      "points_per_million": 8.0,
+      "value_score": 0.763,
+      "selected_by_percent": 2.2,
+      "in_squad": false,
+      "xp_next": 0.86,
+      "xp_horizon": 4.76
     },
     {
       "id": 601,
@@ -7459,7 +7459,7 @@
       "total_points": 37,
       "form": 1.0,
       "points_per_million": 6.98,
-      "value_score": 0.761,
+      "value_score": 0.76,
       "selected_by_percent": 1.7,
       "in_squad": false,
       "xp_next": 1.91,
@@ -7526,21 +7526,6 @@
       "xp_horizon": 10.36
     },
     {
-      "id": 384,
-      "web_name": "Donnarumma",
-      "team_name": "Man City",
-      "position": "GKP",
-      "price_m": 5.4,
-      "total_points": 36,
-      "form": 1.0,
-      "points_per_million": 6.67,
-      "value_score": 0.751,
-      "selected_by_percent": 6.6,
-      "in_squad": false,
-      "xp_next": 1.61,
-      "xp_horizon": 9.61
-    },
-    {
       "id": 101,
       "web_name": "Henderson",
       "team_name": "Chelsea",
@@ -7554,6 +7539,21 @@
       "in_squad": false,
       "xp_next": 1.3,
       "xp_horizon": 6.66
+    },
+    {
+      "id": 384,
+      "web_name": "Donnarumma",
+      "team_name": "Man City",
+      "position": "GKP",
+      "price_m": 5.4,
+      "total_points": 36,
+      "form": 1.0,
+      "points_per_million": 6.67,
+      "value_score": 0.75,
+      "selected_by_percent": 6.6,
+      "in_squad": false,
+      "xp_next": 1.61,
+      "xp_horizon": 9.61
     },
     {
       "id": 611,
@@ -7595,7 +7595,7 @@
       "form": 1.8,
       "points_per_million": 5.56,
       "value_score": 0.745,
-      "selected_by_percent": 2.3,
+      "selected_by_percent": 2.2,
       "in_squad": false,
       "xp_next": 2.71,
       "xp_horizon": 11.9
@@ -7605,10 +7605,10 @@
       "web_name": "Cunha",
       "team_name": "Man Utd",
       "position": "MID",
-      "price_m": 7.8,
+      "price_m": 7.7,
       "total_points": 47,
       "form": 1.8,
-      "points_per_million": 6.03,
+      "points_per_million": 6.1,
       "value_score": 0.745,
       "selected_by_percent": 5.1,
       "in_squad": false,
@@ -7820,25 +7820,10 @@
       "form": 2.2,
       "points_per_million": 4.41,
       "value_score": 0.717,
-      "selected_by_percent": 3.2,
+      "selected_by_percent": 3.3,
       "in_squad": false,
       "xp_next": 1.4,
       "xp_horizon": 7.93
-    },
-    {
-      "id": 69,
-      "web_name": "Scott",
-      "team_name": "Bournemouth",
-      "position": "MID",
-      "price_m": 5.9,
-      "total_points": 34,
-      "form": 1.0,
-      "points_per_million": 5.76,
-      "value_score": 0.717,
-      "selected_by_percent": 2.1,
-      "in_squad": false,
-      "xp_next": 1.42,
-      "xp_horizon": 6.23
     },
     {
       "id": 36,
@@ -7854,6 +7839,21 @@
       "in_squad": false,
       "xp_next": 1.63,
       "xp_horizon": 6.81
+    },
+    {
+      "id": 69,
+      "web_name": "Scott",
+      "team_name": "Bournemouth",
+      "position": "MID",
+      "price_m": 5.9,
+      "total_points": 34,
+      "form": 1.0,
+      "points_per_million": 5.76,
+      "value_score": 0.716,
+      "selected_by_percent": 2.1,
+      "in_squad": false,
+      "xp_next": 1.42,
+      "xp_horizon": 6.23
     },
     {
       "id": 457,
@@ -7924,7 +7924,7 @@
       "total_points": 12,
       "form": 2.8,
       "points_per_million": 2.73,
-      "value_score": 0.706,
+      "value_score": 0.707,
       "selected_by_percent": 0.2,
       "in_squad": false,
       "xp_next": 0.46,
@@ -8074,7 +8074,7 @@
       "total_points": 26,
       "form": 0.5,
       "points_per_million": 5.78,
-      "value_score": 0.694,
+      "value_score": 0.693,
       "selected_by_percent": 0.5,
       "in_squad": false,
       "xp_next": 0.92,
@@ -8090,7 +8090,7 @@
       "form": 1.5,
       "points_per_million": 5.26,
       "value_score": 0.692,
-      "selected_by_percent": 23.2,
+      "selected_by_percent": 23.1,
       "in_squad": false,
       "xp_next": 2.69,
       "xp_horizon": 13.81
@@ -8846,21 +8846,6 @@
       "xp_horizon": 1.84
     },
     {
-      "id": 640,
-      "web_name": "Flemming",
-      "team_name": "Ipswich Town",
-      "position": "FWD",
-      "price_m": 5.5,
-      "total_points": 18,
-      "form": 1.0,
-      "points_per_million": 3.27,
-      "value_score": 0.621,
-      "selected_by_percent": 0.1,
-      "in_squad": false,
-      "xp_next": 0.1,
-      "xp_horizon": 0.5
-    },
-    {
       "id": 551,
       "web_name": "N.Angulo",
       "team_name": "Sunderland",
@@ -8874,6 +8859,21 @@
       "in_squad": false,
       "xp_next": 0.73,
       "xp_horizon": 3.89
+    },
+    {
+      "id": 640,
+      "web_name": "Flemming",
+      "team_name": "Ipswich Town",
+      "position": "FWD",
+      "price_m": 5.5,
+      "total_points": 18,
+      "form": 1.0,
+      "points_per_million": 3.27,
+      "value_score": 0.62,
+      "selected_by_percent": 0.1,
+      "in_squad": false,
+      "xp_next": 0.1,
+      "xp_horizon": 0.5
     },
     {
       "id": 471,
@@ -8900,7 +8900,7 @@
       "form": 0.0,
       "points_per_million": 7.92,
       "value_score": 0.618,
-      "selected_by_percent": 3.5,
+      "selected_by_percent": 3.4,
       "in_squad": false,
       "xp_next": 1.66,
       "xp_horizon": 8.91
@@ -9214,7 +9214,7 @@
       "total_points": 11,
       "form": 0.8,
       "points_per_million": 2.04,
-      "value_score": 0.562,
+      "value_score": 0.561,
       "selected_by_percent": 0.1,
       "in_squad": false,
       "xp_next": 0.4,
@@ -9439,7 +9439,7 @@
       "total_points": 10,
       "form": 0.5,
       "points_per_million": 2.0,
-      "value_score": 0.539,
+      "value_score": 0.538,
       "selected_by_percent": 0.0,
       "in_squad": false,
       "xp_next": 0.07,
@@ -9889,7 +9889,7 @@
       "total_points": 5,
       "form": 0.2,
       "points_per_million": 0.98,
-      "value_score": 0.457,
+      "value_score": 0.456,
       "selected_by_percent": 1.1,
       "in_squad": false,
       "xp_next": 0.09,
@@ -10054,7 +10054,7 @@
       "total_points": 4,
       "form": 0.0,
       "points_per_million": 0.75,
-      "value_score": 0.342,
+      "value_score": 0.341,
       "selected_by_percent": 0.1,
       "in_squad": false,
       "xp_next": 0.04,
@@ -10114,7 +10114,7 @@
       "total_points": 2,
       "form": 0.0,
       "points_per_million": 0.47,
-      "value_score": 0.319,
+      "value_score": 0.318,
       "selected_by_percent": 0.2,
       "in_squad": false,
       "xp_next": 0.03,
@@ -10242,11 +10242,11 @@
       "team_name": "Coventry City",
       "position": "MID",
       "price_m": 5.0,
-      "total_points": 60,
-      "form": 5.8,
-      "selected_by_percent": 2.5,
-      "xp_next": 4.56,
-      "xp_horizon": 23.28
+      "total_points": 61,
+      "form": 6.0,
+      "selected_by_percent": 2.6,
+      "xp_next": 4.69,
+      "xp_horizon": 23.94
     },
     {
       "id": 336,
@@ -10292,7 +10292,7 @@
       "price_m": 5.7,
       "total_points": 60,
       "form": 5.5,
-      "selected_by_percent": 6.1,
+      "selected_by_percent": 6.2,
       "xp_next": 6.34,
       "xp_horizon": 26.9
     },
@@ -10352,7 +10352,7 @@
       "price_m": 6.1,
       "status": "s",
       "chance_of_playing_next_round": 0.0,
-      "selected_by_percent": 13.0,
+      "selected_by_percent": 12.9,
       "news": "Suspended until 13 Dec",
       "in_squad": false
     },
@@ -10503,7 +10503,7 @@
       "web_name": "Yalcouy\u00e9",
       "team_name": "Brighton",
       "position": "MID",
-      "price_m": 4.4,
+      "price_m": 4.3,
       "status": "i",
       "chance_of_playing_next_round": 0.0,
       "selected_by_percent": 1.9,
