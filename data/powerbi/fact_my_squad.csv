@@ -220,7 +220,7 @@ gameweek,player_id,squad_slot,is_captain,is_vice_captain,started,multiplier,play
 15,166,9,False,False,True,1,20.0,20.0,0.0
 15,79,10,False,False,True,1,2.0,2.0,0.0
 15,411,11,False,True,True,1,6.0,6.0,0.0
-15,572,12,False,False,False,0,0.0,0.0,0.0
+15,572,12,False,False,False,0,10.0,0.0,10.0
 15,334,13,False,False,False,0,8.0,0.0,8.0
 15,68,14,False,False,False,0,2.0,0.0,2.0
 15,8,15,False,False,False,0,5.0,0.0,5.0
