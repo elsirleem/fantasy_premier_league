@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T01:08:53.832150+00:00",
+  "generated_at": "2026-12-16T07:42:29.089877+00:00",
   "is_demo": false,
   "entry_id": 1170807,
   "season": "2026/27",
   "current_gameweek": 15,
-  "total_players": 11427328,
+  "total_players": 11428035,
   "summary": {
     "manager_name": "S Lawal",
     "team_name": "ghost_fc",
@@ -1761,7 +1761,7 @@
             4.89
           ],
           "status": "a",
-          "selected_by_percent": 11.0
+          "selected_by_percent": 11.1
         },
         "gain": 15.71,
         "bank_after_m": 1.5,
@@ -1843,7 +1843,7 @@
             4.13
           ],
           "status": "d",
-          "selected_by_percent": 23.3,
+          "selected_by_percent": 23.2,
           "selling_price_m": 5.1
         },
         "in": {
@@ -5256,7 +5256,7 @@
       "form": 7.0,
       "points_per_million": 17.87,
       "value_score": 1.0,
-      "selected_by_percent": 14.3,
+      "selected_by_percent": 14.4,
       "in_squad": true,
       "xp_next": 4.19,
       "xp_horizon": 28.39
@@ -5391,7 +5391,7 @@
       "form": 7.0,
       "points_per_million": 13.05,
       "value_score": 0.972,
-      "selected_by_percent": 11.0,
+      "selected_by_percent": 11.1,
       "in_squad": false,
       "xp_next": 7.31,
       "xp_horizon": 30.91
@@ -5481,7 +5481,7 @@
       "form": 4.6,
       "points_per_million": 14.63,
       "value_score": 0.963,
-      "selected_by_percent": 13.1,
+      "selected_by_percent": 13.2,
       "in_squad": true,
       "xp_next": 5.98,
       "xp_horizon": 25.0
@@ -6501,7 +6501,7 @@
       "form": 3.6,
       "points_per_million": 8.27,
       "value_score": 0.845,
-      "selected_by_percent": 1.8,
+      "selected_by_percent": 1.7,
       "in_squad": false,
       "xp_next": 2.96,
       "xp_horizon": 14.4
@@ -6981,7 +6981,7 @@
       "form": 2.0,
       "points_per_million": 9.66,
       "value_score": 0.806,
-      "selected_by_percent": 7.4,
+      "selected_by_percent": 7.3,
       "in_squad": false,
       "xp_next": 2.0,
       "xp_horizon": 9.62
@@ -10477,7 +10477,7 @@
       "price_m": 5.3,
       "status": "d",
       "chance_of_playing_next_round": 75.0,
-      "selected_by_percent": 23.3,
+      "selected_by_percent": 23.2,
       "news": "Illness - 75% chance of playing",
       "in_squad": true
     },

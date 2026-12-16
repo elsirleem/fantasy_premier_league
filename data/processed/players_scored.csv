@@ -68,7 +68,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 57,Đorđe Petrović,Petrović,3,Bournemouth,BOU,GKP,4.5,45,0,47,3.4,3.1,1350,15,0,0,5,0,3.7,24.0,0.0,3.4,a,,,10.44,0.76,0.911
 58,Fraser Forster,Forster,3,Bournemouth,BOU,GKP,3.9,39,-1,0,0.0,0.0,0,0,0,0,0,0,2.9,0.0,0.0,0.0,a,,,0.0,0.0,0.181
 59,Will Dennis,Dennis,3,Bournemouth,BOU,GKP,4.0,40,0,0,0.0,0.0,0,0,0,0,0,0,0.1,0.0,0.0,0.0,u,0.0,Has joined MK Dons permanently,0.0,0.0,0.181
-60,James Hill,Hill,3,Bournemouth,BOU,DEF,5.9,59,4,77,7.0,5.1,1350,15,1,1,5,7,11.0,63.9,0.14,7.0,a,,,13.05,1.19,0.972
+60,James Hill,Hill,3,Bournemouth,BOU,DEF,5.9,59,4,77,7.0,5.1,1350,15,1,1,5,7,11.1,63.9,0.14,7.0,a,,,13.05,1.19,0.972
 61,Adrien Truffert,Truffert,3,Bournemouth,BOU,DEF,5.4,54,-1,46,2.6,3.1,1343,15,0,1,5,3,3.4,53.3,0.1,2.6,a,,,8.52,0.48,0.81
 62,Bafodé Diakité,Diakité,3,Bournemouth,BOU,DEF,4.9,49,-1,6,0.4,1.0,33,0,0,0,0,0,0.1,1.4,0.0,0.4,a,,,1.22,0.08,0.458
 63,Veljko Milosavljevic,Milosavljević,3,Bournemouth,BOU,DEF,4.9,49,-1,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,a,100.0,,0.0,0.0,0.181
@@ -105,7 +105,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 90,Aaron Hickey,Hickey,4,Brentford,BRE,DEF,4.4,44,-1,9,0.0,0.9,350,3,0,0,0,0,0.0,9.8,0.04,0.0,i,0.0,Hamstring injury - Expected back 19 Dec,2.05,0.0,0.377
 92,Kim Ji-soo,Ji-soo,4,Brentford,BRE,DEF,4.4,44,-1,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,a,,,0.0,0.0,0.181
 93,Jannik Schuster,Schuster,4,Brentford,BRE,DEF,4.3,43,-2,22,0.0,5.5,298,3,0,1,1,3,0.3,13.6,0.19,0.0,i,0.0,Knock - Unknown return date,5.12,0.0,0.487
-94,Kevin Schade,Schade,4,Brentford,BRE,MID,5.8,58,-2,56,2.0,3.7,980,10,4,2,3,6,7.4,57.5,0.42,2.0,a,100.0,,9.66,0.34,0.806
+94,Kevin Schade,Schade,4,Brentford,BRE,MID,5.8,58,-2,56,2.0,3.7,980,10,4,2,3,6,7.3,57.5,0.42,2.0,a,100.0,,9.66,0.34,0.806
 95,Dango Ouattara,O.Dango,4,Brentford,BRE,MID,6.3,63,-2,61,7.0,4.1,831,11,2,5,5,8,2.4,63.2,0.39,7.0,a,,,9.68,1.11,0.924
 96,Mikkel Damsgaard,Damsgaard,4,Brentford,BRE,MID,5.2,52,-3,32,2.6,2.5,771,8,0,1,5,3,0.3,58.3,0.37,2.6,a,100.0,,6.15,0.5,0.754
 97,Mathias Jensen,Jensen,4,Brentford,BRE,MID,5.4,54,-1,22,1.6,2.0,418,4,0,2,2,0,0.1,24.5,0.24,1.6,a,100.0,,4.07,0.3,0.624
@@ -356,7 +356,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 340,Joe Gelhardt,Gelhardt,11,Hull City,HUL,MID,5.0,50,0,13,0.0,2.2,128,1,1,0,0,1,0.0,13.9,0.93,0.0,a,100.0,,2.6,0.0,0.401
 556,Matt Targett,Targett,11,Hull City,HUL,DEF,3.8,38,-2,1,0.0,1.0,5,0,0,0,0,0,1.0,0.0,0.0,0.0,i,0.0,Ankle injury - Unknown return date,0.26,0.0,0.297
 563,Hidemasa Morita,Morita,11,Hull City,HUL,MID,4.9,49,-1,5,0.0,1.0,106,1,0,0,0,0,0.0,5.1,0.01,0.0,i,0.0,Groin injury - Unknown return date,1.02,0.0,0.337
-572,Konstantinos Tzolakis,Tzolakis,11,Hull City,HUL,GKP,4.7,47,2,84,7.0,5.6,1350,15,0,0,6,15,14.3,52.8,0.0,7.0,a,,,17.87,1.49,1.0
+572,Konstantinos Tzolakis,Tzolakis,11,Hull City,HUL,GKP,4.7,47,2,84,7.0,5.6,1350,15,0,0,6,15,14.4,52.8,0.0,7.0,a,,,17.87,1.49,1.0
 574,Jens Hjertø-Dahl,Hjertø-Dahl,11,Hull City,HUL,MID,4.7,47,-3,4,0.6,1.0,68,0,0,0,0,0,0.0,2.0,0.18,0.6,a,,,0.85,0.13,0.461
 576,Elliot Stroud,Stroud,11,Hull City,HUL,MID,4.9,49,-1,24,1.6,2.2,700,10,0,1,3,0,0.1,21.2,0.06,0.0,i,0.0,Calf injury - Unknown return date,4.9,0.33,0.664
 585,Lucas Herrington,Herrington,11,Hull City,HUL,DEF,3.9,39,-1,15,1.0,1.5,455,4,0,0,0,0,0.5,15.6,0.01,1.0,a,,,3.85,0.26,0.604
@@ -412,7 +412,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 331,Gabriel Gudmundsson,Gudmundsson,13,Leeds,LEE,DEF,4.5,45,0,50,4.4,4.2,983,12,0,2,5,4,0.2,35.2,0.09,4.4,a,100.0,,11.11,0.98,0.941
 332,James Justin,Justin,13,Leeds,LEE,DEF,4.6,46,1,68,3.4,4.5,1271,15,1,0,6,5,3.3,54.3,0.16,3.4,a,,,14.78,0.74,0.952
 333,Sebastiaan Bornauw,Bornauw,13,Leeds,LEE,DEF,4.5,45,0,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,u,0.0,Has joined Hamburg SV on loan for the rest of the season,0.0,0.0,0.181
-334,Tarik Muharemović,Muharemović,13,Leeds,LEE,DEF,5.4,54,4,79,4.6,5.3,1350,15,0,2,6,3,13.1,65.3,0.1,4.6,a,,,14.63,0.85,0.963
+334,Tarik Muharemović,Muharemović,13,Leeds,LEE,DEF,5.4,54,4,79,4.6,5.3,1350,15,0,2,6,3,13.2,65.3,0.1,4.6,a,,,14.63,0.85,0.963
 335,Anton Stach,Stach,13,Leeds,LEE,MID,5.9,59,-1,37,0.8,2.8,771,7,1,0,3,3,1.3,46.8,0.26,0.8,a,100.0,,6.27,0.14,0.662
 336,Noah Okafor,Okafor,13,Leeds,LEE,MID,5.7,57,-3,49,4.2,3.8,735,10,4,0,4,4,1.2,50.1,0.26,0.0,i,0.0,Thigh injury - Expected back 1 Jan,8.6,0.74,0.865
 337,Brenden Aaronson,Aaronson,13,Leeds,LEE,MID,5.1,51,-4,22,2.0,1.8,379,3,1,0,2,1,0.3,15.3,0.06,0.0,i,0.0,Foot injury - Unknown return date,4.31,0.39,0.653
@@ -443,7 +443,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 355,Harvey Davies,Davies,14,Liverpool,LIV,GKP,3.9,39,-1,0,0.0,0.0,0,0,0,0,0,0,0.1,0.0,0.0,0.0,a,,,0.0,0.0,0.181
 356,Virgil van Dijk,Virgil,14,Liverpool,LIV,DEF,6.5,65,0,56,2.6,4.0,1260,14,0,0,5,1,13.8,57.0,0.09,1.3,d,50.0,Knee injury - 50% chance of playing,8.62,0.4,0.795
 357,Jeremie Frimpong,Frimpong,14,Liverpool,LIV,DEF,5.1,51,-4,6,0.4,0.7,299,3,0,0,0,0,1.1,23.0,0.28,0.4,a,100.0,,1.18,0.08,0.454
-358,Milos Kerkez,Kerkez,14,Liverpool,LIV,DEF,5.2,52,-3,43,3.6,2.9,1209,13,0,0,5,2,1.8,43.2,0.06,3.6,a,,,8.27,0.69,0.845
+358,Milos Kerkez,Kerkez,14,Liverpool,LIV,DEF,5.2,52,-3,43,3.6,2.9,1209,13,0,0,5,2,1.7,43.2,0.06,3.6,a,,,8.27,0.69,0.845
 359,Joe Gomez,Gomez,14,Liverpool,LIV,DEF,4.9,49,-1,10,1.4,1.7,105,1,0,0,1,0,0.0,2.1,0.1,1.4,a,100.0,,2.04,0.29,0.546
 360,Conor Bradley,Bradley,14,Liverpool,LIV,DEF,4.9,49,-1,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,i,0.0,Knee injury - Unknown return date,0.0,0.0,0.181
 361,Wellity Lucky,Lucky,14,Liverpool,LIV,DEF,3.9,39,-1,0,0.0,0.0,0,0,0,0,0,0,0.1,0.0,0.0,0.0,a,,,0.0,0.0,0.181
@@ -607,7 +607,7 @@ id,full_name,web_name,team,team_name,team_short,position,price_m,now_cost,cost_c
 581,Ousmane Diomande,Diomande,18,Nott'm Forest,NFO,DEF,5.3,53,-2,21,2.2,2.6,613,7,0,0,1,0,0.5,19.2,0.07,2.2,a,,,3.96,0.42,0.653
 590,Steven Benda,Benda,18,Nott'm Forest,NFO,GKP,4.5,45,0,0,0.0,0.0,0,0,0,0,0,0,0.1,0.0,0.0,0.0,a,,,0.0,0.0,0.181
 679,Grady McDonnell,McDonnell,18,Nott'm Forest,NFO,MID,4.5,45,0,0,0.0,0.0,0,0,0,0,0,0,0.0,0.0,0.0,0.0,a,,,0.0,0.0,0.181
-112,Jan Paul van Hecke,Van Hecke,19,Spurs,TOT,DEF,5.3,53,3,72,3.0,5.1,1215,14,2,0,6,7,23.3,81.4,0.2,2.2,d,75.0,Illness - 75% chance of playing,13.58,0.57,0.918
+112,Jan Paul van Hecke,Van Hecke,19,Spurs,TOT,DEF,5.3,53,3,72,3.0,5.1,1215,14,2,0,6,7,23.2,81.4,0.2,2.2,d,75.0,Illness - 75% chance of playing,13.58,0.57,0.918
 147,Tosin Adarabioyo,Tosin,19,Spurs,TOT,DEF,4.3,43,-2,3,0.0,1.0,120,2,0,0,0,0,0.1,3.9,0.1,0.0,d,75.0,Calf injury - 75% chance of playing,0.7,0.0,0.325
 401,Omar Marmoush,Marmoush,19,Spurs,TOT,FWD,7.0,70,0,34,2.0,2.4,843,10,1,1,6,3,1.7,43.3,0.18,2.0,a,100.0,,4.86,0.29,0.646
 403,Sávio Moreira de Oliveira,Sávio,19,Spurs,TOT,MID,6.4,64,-1,11,0.2,2.2,355,4,0,0,2,0,0.3,34.6,0.39,0.0,i,0.0,Hamstring injury - Unknown return date,1.72,0.03,0.449
