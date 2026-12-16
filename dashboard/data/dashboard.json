@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T07:42:29.089877+00:00",
+  "generated_at": "2026-12-16T15:57:42.450184+00:00",
   "is_demo": false,
   "entry_id": 1170807,
   "season": "2026/27",
   "current_gameweek": 15,
-  "total_players": 11428035,
+  "total_players": 11430223,
   "summary": {
     "manager_name": "S Lawal",
     "team_name": "ghost_fc",
@@ -1761,7 +1761,7 @@
             4.89
           ],
           "status": "a",
-          "selected_by_percent": 11.1
+          "selected_by_percent": 11.2
         },
         "gain": 15.71,
         "bank_after_m": 1.5,
@@ -1782,7 +1782,7 @@
               5.09
             ],
             "status": "a",
-            "selected_by_percent": 13.7,
+            "selected_by_percent": 13.8,
             "gain": 11.52
           },
           {
@@ -1843,7 +1843,7 @@
             4.13
           ],
           "status": "d",
-          "selected_by_percent": 23.2,
+          "selected_by_percent": 23.0,
           "selling_price_m": 5.1
         },
         "in": {
@@ -1862,7 +1862,7 @@
             5.09
           ],
           "status": "a",
-          "selected_by_percent": 13.7
+          "selected_by_percent": 13.8
         },
         "gain": 11.39,
         "bank_after_m": 1.1,
@@ -1921,7 +1921,7 @@
               2.76
             ],
             "status": "a",
-            "selected_by_percent": 6.7,
+            "selected_by_percent": 6.8,
             "gain": 5.88
           }
         ]
@@ -1944,7 +1944,7 @@
             3.52
           ],
           "status": "a",
-          "selected_by_percent": 42.6,
+          "selected_by_percent": 42.5,
           "selling_price_m": 6.1
         },
         "in": {
@@ -1984,7 +1984,7 @@
               4.33
             ],
             "status": "a",
-            "selected_by_percent": 10.5,
+            "selected_by_percent": 10.6,
             "gain": 5.56
           },
           {
@@ -2085,7 +2085,7 @@
               5.25
             ],
             "status": "a",
-            "selected_by_percent": 16.2,
+            "selected_by_percent": 16.4,
             "gain": 5.2
           },
           {
@@ -2146,7 +2146,7 @@
             3.89
           ],
           "status": "a",
-          "selected_by_percent": 31.3,
+          "selected_by_percent": 31.4,
           "selling_price_m": 6.6
         },
         "in": {
@@ -2165,7 +2165,7 @@
             5.39
           ],
           "status": "a",
-          "selected_by_percent": 26.8
+          "selected_by_percent": 26.9
         },
         "gain": 5.8,
         "bank_after_m": 3.4,
@@ -5376,7 +5376,7 @@
       "form": 5.0,
       "points_per_million": 13.11,
       "value_score": 0.972,
-      "selected_by_percent": 6.7,
+      "selected_by_percent": 6.8,
       "in_squad": false,
       "xp_next": 4.36,
       "xp_horizon": 21.21
@@ -5391,7 +5391,7 @@
       "form": 7.0,
       "points_per_million": 13.05,
       "value_score": 0.972,
-      "selected_by_percent": 11.1,
+      "selected_by_percent": 11.2,
       "in_squad": false,
       "xp_next": 7.31,
       "xp_horizon": 30.91
@@ -5436,7 +5436,7 @@
       "form": 4.6,
       "points_per_million": 14.81,
       "value_score": 0.968,
-      "selected_by_percent": 10.5,
+      "selected_by_percent": 10.6,
       "in_squad": false,
       "xp_next": 5.86,
       "xp_horizon": 24.5
@@ -5451,7 +5451,7 @@
       "form": 7.2,
       "points_per_million": 12.31,
       "value_score": 0.965,
-      "selected_by_percent": 24.2,
+      "selected_by_percent": 24.1,
       "in_squad": true,
       "xp_next": 5.34,
       "xp_horizon": 29.75
@@ -5481,7 +5481,7 @@
       "form": 4.6,
       "points_per_million": 14.63,
       "value_score": 0.963,
-      "selected_by_percent": 13.2,
+      "selected_by_percent": 13.3,
       "in_squad": true,
       "xp_next": 5.98,
       "xp_horizon": 25.0
@@ -5646,7 +5646,7 @@
       "form": 3.8,
       "points_per_million": 16.18,
       "value_score": 0.949,
-      "selected_by_percent": 13.7,
+      "selected_by_percent": 13.8,
       "in_squad": false,
       "xp_next": 5.86,
       "xp_horizon": 26.72
@@ -5676,7 +5676,7 @@
       "form": 3.4,
       "points_per_million": 15.31,
       "value_score": 0.947,
-      "selected_by_percent": 11.8,
+      "selected_by_percent": 11.9,
       "in_squad": false,
       "xp_next": 4.96,
       "xp_horizon": 20.73
@@ -5691,7 +5691,7 @@
       "form": 6.6,
       "points_per_million": 11.25,
       "value_score": 0.945,
-      "selected_by_percent": 26.8,
+      "selected_by_percent": 26.9,
       "in_squad": false,
       "xp_next": 6.58,
       "xp_horizon": 28.8
@@ -5781,7 +5781,7 @@
       "form": 6.0,
       "points_per_million": 10.92,
       "value_score": 0.934,
-      "selected_by_percent": 4.5,
+      "selected_by_percent": 4.6,
       "in_squad": false,
       "xp_next": 4.87,
       "xp_horizon": 24.29
@@ -5856,7 +5856,7 @@
       "form": 3.2,
       "points_per_million": 15.96,
       "value_score": 0.927,
-      "selected_by_percent": 53.4,
+      "selected_by_percent": 53.5,
       "in_squad": true,
       "xp_next": 5.61,
       "xp_horizon": 25.6
@@ -5931,7 +5931,7 @@
       "form": 5.0,
       "points_per_million": 11.36,
       "value_score": 0.923,
-      "selected_by_percent": 16.2,
+      "selected_by_percent": 16.4,
       "in_squad": false,
       "xp_next": 5.78,
       "xp_horizon": 27.25
@@ -5991,7 +5991,7 @@
       "form": 4.6,
       "points_per_million": 11.74,
       "value_score": 0.915,
-      "selected_by_percent": 36.9,
+      "selected_by_percent": 37.0,
       "in_squad": true,
       "xp_next": 5.39,
       "xp_horizon": 23.58
@@ -6051,7 +6051,7 @@
       "form": 3.8,
       "points_per_million": 11.94,
       "value_score": 0.903,
-      "selected_by_percent": 31.3,
+      "selected_by_percent": 31.4,
       "in_squad": true,
       "xp_next": 5.26,
       "xp_horizon": 23.0
@@ -6471,7 +6471,7 @@
       "form": 4.4,
       "points_per_million": 9.25,
       "value_score": 0.85,
-      "selected_by_percent": 41.1,
+      "selected_by_percent": 41.2,
       "in_squad": false,
       "xp_next": 4.88,
       "xp_horizon": 24.34
@@ -6561,7 +6561,7 @@
       "form": 2.4,
       "points_per_million": 10.37,
       "value_score": 0.842,
-      "selected_by_percent": 3.8,
+      "selected_by_percent": 3.7,
       "in_squad": false,
       "xp_next": 2.26,
       "xp_horizon": 12.56
@@ -6576,7 +6576,7 @@
       "form": 3.8,
       "points_per_million": 8.47,
       "value_score": 0.84,
-      "selected_by_percent": 1.2,
+      "selected_by_percent": 1.3,
       "in_squad": false,
       "xp_next": 3.08,
       "xp_horizon": 13.48
@@ -6741,7 +6741,7 @@
       "form": 2.0,
       "points_per_million": 11.29,
       "value_score": 0.829,
-      "selected_by_percent": 42.6,
+      "selected_by_percent": 42.5,
       "in_squad": true,
       "xp_next": 4.05,
       "xp_horizon": 18.94
@@ -6786,7 +6786,7 @@
       "form": 1.0,
       "points_per_million": 13.48,
       "value_score": 0.825,
-      "selected_by_percent": 18.7,
+      "selected_by_percent": 18.6,
       "in_squad": false,
       "xp_next": 2.74,
       "xp_horizon": 12.83
@@ -6846,7 +6846,7 @@
       "form": 3.2,
       "points_per_million": 9.88,
       "value_score": 0.821,
-      "selected_by_percent": 29.6,
+      "selected_by_percent": 29.7,
       "in_squad": false,
       "xp_next": 5.25,
       "xp_horizon": 24.57
@@ -7371,7 +7371,7 @@
       "form": 4.0,
       "points_per_million": 5.0,
       "value_score": 0.775,
-      "selected_by_percent": 0.7,
+      "selected_by_percent": 0.6,
       "in_squad": false,
       "xp_next": 0.81,
       "xp_horizon": 4.42
@@ -7656,7 +7656,7 @@
       "form": 2.6,
       "points_per_million": 7.96,
       "value_score": 0.74,
-      "selected_by_percent": 26.6,
+      "selected_by_percent": 26.5,
       "in_squad": false,
       "xp_next": 3.87,
       "xp_horizon": 18.63
@@ -7731,7 +7731,7 @@
       "form": 5.2,
       "points_per_million": 6.07,
       "value_score": 0.733,
-      "selected_by_percent": 20.8,
+      "selected_by_percent": 20.7,
       "in_squad": false,
       "xp_next": 3.65,
       "xp_horizon": 23.91
@@ -8256,7 +8256,7 @@
       "form": 0.6,
       "points_per_million": 7.6,
       "value_score": 0.673,
-      "selected_by_percent": 19.2,
+      "selected_by_percent": 19.1,
       "in_squad": false,
       "xp_next": 1.32,
       "xp_horizon": 6.12
@@ -9141,7 +9141,7 @@
       "form": 0.6,
       "points_per_million": 4.39,
       "value_score": 0.579,
-      "selected_by_percent": 6.1,
+      "selected_by_percent": 6.0,
       "in_squad": false,
       "xp_next": 0.55,
       "xp_horizon": 3.05
@@ -9411,7 +9411,7 @@
       "form": 1.4,
       "points_per_million": 2.04,
       "value_score": 0.546,
-      "selected_by_percent": 0.0,
+      "selected_by_percent": 0.1,
       "in_squad": false,
       "xp_next": 0.11,
       "xp_horizon": 0.54
@@ -10428,7 +10428,7 @@
       "price_m": 6.5,
       "total_points": 71,
       "form": 6.0,
-      "selected_by_percent": 4.5,
+      "selected_by_percent": 4.6,
       "xp_next": 4.87,
       "xp_horizon": 24.29
     },
@@ -10477,7 +10477,7 @@
       "price_m": 5.3,
       "status": "d",
       "chance_of_playing_next_round": 75.0,
-      "selected_by_percent": 23.2,
+      "selected_by_percent": 23.0,
       "news": "Illness - 75% chance of playing",
       "in_squad": true
     },
@@ -10499,7 +10499,7 @@
       "price_m": 6.5,
       "status": "d",
       "chance_of_playing_next_round": 50.0,
-      "selected_by_percent": 13.8,
+      "selected_by_percent": 13.7,
       "news": "Knee injury - 50% chance of playing",
       "in_squad": false
     },
@@ -10675,7 +10675,7 @@
       "price_m": 5.7,
       "status": "i",
       "chance_of_playing_next_round": 0.0,
-      "selected_by_percent": 1.2,
+      "selected_by_percent": 1.1,
       "news": "Thigh injury - Expected back 1 Jan",
       "in_squad": false
     },
