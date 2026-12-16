@@ -595,7 +595,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 23,Fábio Vieira,Arsenal,MID,5.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 671,Gunter,Spurs,GKP,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 675,Proctor,Sunderland,MID,4.5,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-673,Browne,Sunderland,MID,4.5,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+673,Browne,Sunderland,MID,4.5,i,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 651,J.Angulo,Sunderland,FWD,4.4,a,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 646,Fofana,Sunderland,MID,5.3,a,0.7,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2,Arrizabalaga,Arsenal,GKP,4.9,a,0.6,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -614,13 +614,13 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 221,Drakes-Thomas,Crystal Palace,MID,4.3,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 648,Bahoya,Leeds,MID,4.8,a,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 629,Zetterer,Leeds,GKP,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-625,Cairns,Leeds,GKP,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+625,Cairns,Leeds,GKP,3.9,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 604,Cresswell,Leeds,MID,4.4,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 603,Lienou,Leeds,DEF,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 349,Mateo Joseph,Leeds,FWD,4.4,i,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 361,Lucky,Liverpool,DEF,3.9,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 360,Bradley,Liverpool,DEF,4.9,i,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-355,Davies,Liverpool,GKP,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+355,Davies,Liverpool,GKP,3.9,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 351,Mamardashvili,Liverpool,GKP,4.8,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 424,Amass,Man Utd,DEF,3.9,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 370,Chiesa,Liverpool,MID,5.3,a,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -634,7 +634,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 678,Chambers,Liverpool,DEF,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 378,McConnell,Liverpool,MID,4.3,a,0.6,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 376,Bajcetic,Liverpool,MID,5.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-374,Endo,Liverpool,MID,4.8,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+374,Endo,Liverpool,MID,4.8,i,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 530,Patterson,Sunderland,GKP,4.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 143,Chalobah,Chelsea,DEF,5.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 141,Jörgensen,Chelsea,GKP,5.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
