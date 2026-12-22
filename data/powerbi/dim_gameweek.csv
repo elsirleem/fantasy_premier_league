@@ -22,10 +22,10 @@ gameweek,name,deadline_date,finished,is_current
 21,Gameweek 21,2027-01-16,False,False
 22,Gameweek 22,2027-01-23,False,False
 23,Gameweek 23,2027-01-30,False,False
-24,Gameweek 24,2027-02-06,False,False
-25,Gameweek 25,2027-02-10,False,False
+24,Gameweek 24,2027-02-05,False,False
+25,Gameweek 25,2027-02-09,False,False
 26,Gameweek 26,2027-02-20,False,False
-27,Gameweek 27,2027-02-27,False,False
+27,Gameweek 27,2027-02-26,False,False
 28,Gameweek 28,2027-03-03,False,False
 29,Gameweek 29,2027-03-13,False,False
 30,Gameweek 30,2027-03-20,False,False
