@@ -2,7 +2,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 453,Barnes,Newcastle,MID,6.6,a,7.75,1.0,1.0,7.32,8.95,6.63,7.36,8.95,7.32,39.21
 411,Haaland,Man City,FWD,15.9,a,7.75,1.0,1.0,7.36,7.36,8.14,6.63,8.95,7.36,38.44
 426,B.Fernandes,Man Utd,MID,11.7,a,6.75,0.938,1.0,7.31,7.31,5.41,6.65,6.01,7.31,32.69
-127,Gomez,Brighton,MID,5.0,a,6.3,1.0,1.0,6.58,5.98,7.28,6.62,5.39,6.58,31.85
+127,Gomez,Brighton,MID,5.1,a,6.3,1.0,1.0,6.58,5.98,7.28,6.62,5.39,6.58,31.85
 115,De Cuyper,Brighton,DEF,5.8,a,6.2,1.0,1.0,6.77,5.89,7.49,6.51,5.01,6.77,31.67
 109,Verbruggen,Brighton,GKP,5.0,a,5.9,1.0,1.0,6.45,5.61,7.12,6.2,4.76,6.45,30.14
 346,Calvert-Lewin,Leeds,FWD,6.5,a,6.1,1.0,1.0,5.79,5.79,6.41,5.76,5.79,5.79,29.54
@@ -59,7 +59,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 13,Rice,Arsenal,MID,7.4,a,3.65,0.875,1.0,3.34,3.34,3.69,3.35,3.03,3.34,16.75
 368,Szoboszlai,Liverpool,MID,6.9,a,3.95,0.812,1.0,3.05,3.05,3.7,3.05,3.7,3.05,16.55
 112,Van Hecke,Spurs,DEF,5.2,a,3.7,0.938,1.0,3.64,3.1,2.31,3.79,3.64,3.64,16.48
-210,Wharton,Crystal Palace,MID,5.3,a,3.45,1.0,1.0,3.26,3.62,2.95,3.62,2.95,3.26,16.4
+210,Wharton,Crystal Palace,MID,5.2,a,3.45,1.0,1.0,3.26,3.62,2.95,3.62,2.95,3.26,16.4
 10,White,Arsenal,DEF,5.2,a,4.8,0.625,1.0,3.28,3.28,3.62,3.15,2.85,3.28,16.18
 388,Guéhi,Man City,DEF,5.9,a,3.45,0.938,1.0,3.07,3.07,3.4,2.61,3.91,3.07,16.06
 472,Murillo,Nott'm Forest,DEF,5.5,a,3.55,0.938,1.0,3.16,3.16,4.02,3.5,2.21,3.16,16.05
@@ -132,7 +132,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 515,Maddison,Spurs,MID,6.2,a,4.95,0.438,1.0,2.28,2.05,1.65,2.27,2.28,2.28,10.53
 459,L.Miley,Newcastle,MID,5.5,a,2.55,0.812,1.0,1.96,2.39,1.77,1.97,2.39,1.96,10.48
 639,Andrés,Brighton,MID,5.5,a,3.0,0.688,1.0,2.16,1.96,2.38,2.17,1.76,2.16,10.43
-129,Ayari,Brighton,MID,5.3,a,2.7,0.75,1.0,2.12,1.92,2.34,2.13,1.73,2.12,10.24
+129,Ayari,Brighton,MID,5.2,a,2.7,0.75,1.0,2.12,1.92,2.34,2.13,1.73,2.12,10.24
 257,Bassey,Fulham,DEF,4.5,a,2.3,0.938,1.0,1.93,1.93,2.05,2.27,2.05,1.93,10.23
 390,Rúben,Man City,DEF,5.4,a,2.3,0.875,1.0,1.91,1.91,2.11,1.63,2.43,1.91,9.99
 545,Sadiki,Sunderland,MID,4.7,a,2.4,0.875,1.0,1.99,1.99,2.21,1.98,1.8,1.99,9.97
@@ -483,7 +483,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 299,Burstow,Hull City,FWD,4.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 298,Destan,Hull City,FWD,4.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 509,Byfield,Spurs,DEF,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-508,Davies,Spurs,DEF,3.9,a,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+508,Davies,Spurs,DEF,3.8,a,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 507,Phillips,Spurs,DEF,4.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 505,Spence,Spurs,DEF,4.5,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 160,Garnacho,Aston Villa,MID,5.6,a,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -561,7 +561,7 @@ id,web_name,team_name,position,price_m,status,base_rate,start_rate,avail_next,xp
 181,Brau,Coventry City,DEF,4.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 180,Woolfenden,Coventry City,DEF,3.9,i,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 307,Johnson,Ipswich Town,DEF,4.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-178,Bidwell,Coventry City,DEF,4.0,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+178,Bidwell,Coventry City,DEF,3.9,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 177,Kesler-Hayden,Coventry City,DEF,3.9,a,0.5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 174,Kitching,Coventry City,DEF,4.0,u,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 172,Wilson,Coventry City,GKP,4.3,a,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
